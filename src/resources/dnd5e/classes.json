@@ -2611,6 +2611,18 @@
           "Utilisation d'objets magiques|Roublard|PHB24|Voleur|PHB24|13",
           "Réflexes de voleur|Roublard|PHB24|Voleur|PHB24|17"
         ]
+      },
+      {
+        "name": "Bretteur",
+        "shortName": "Bretteur",
+        "source": "XGE",
+        "page": 0,
+        "subclassFeatures": [
+          "Bretteur|Roublard|PHB|Bretteur|XGE|3",
+          "Panache|Roublard|PHB|Bretteur|XGE|9",
+          "Manoeuvre élégante|Roublard|PHB|Bretteur|XGE|13",
+          "Maître dueliste|Roublard|PHB|Bretteur|XGE|17"
+        ]
       }
     ],
     "classFeatures": [
@@ -3603,6 +3615,100 @@
         "header": 2,
         "entries": [
           "Vous avez acquis l'art de tendre une embuscade et d'échapper au danger promptement. Vous pouvez jouer deux tours lors du premier round de chaque combat. Vous jouez votre premier tour à votre rang d'{@variantrule Initiative|PHB24} normal et votre deuxième tour à ce même rang moins 10."
+        ]
+      },
+      "Bretteur",
+      {
+        "name": "Bretteur",
+        "source": "XGE",
+        "page": 0,
+        "className": "Roublard",
+        "classSource": "PHB",
+        "subclassShortName": "Bretteur",
+        "subclassSource": "XGE",
+        "level": 3,
+        "entries": [
+          {
+            "type": "refSubclassFeature",
+            "subclassFeature": "Jeux de jambe sophistiqué|Roublard|PHB|Bretteur|XGE|3"
+          },
+          {
+            "type": "refSubclassFeature",
+            "subclassFeature": "Audace désinvolte|Roublard|PHB|Bretteur|XGE|3"
+          }
+        ]
+      },
+      {
+        "name": "Jeux de jambe sophistiqué",
+        "source": "XGE",
+        "page": 0,
+        "className": "Roublard",
+        "classSource": "PHB",
+        "subclassShortName": "Bretteur",
+        "subclassSource": "XGE",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "Lorsque vous choisissez cet archétype au niveau 3, vous apprenez à porter un coup puis à vous éclipser sans représailles. Pendant votre tour, si vous faites une attaque au corps à corps contre une créature, cette créature ne peut pas faire d'attaques d'opportunité contre vous pour le reste de votre tour."
+        ]
+      },
+      {
+        "name": "Audace désinvolte",
+        "source": "XGE",
+        "page": 0,
+        "className": "Roublard",
+        "classSource": "PHB",
+        "subclassShortName": "Bretteur",
+        "subclassSource": "XGE",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "À partir du niveau 3, votre assurance vous propulse au combat. Vous pouvez vous accorder un bonus à vos jets d'initiative égal à votre modificateur de Charisme.",
+          "Vous gagnez également un moyen supplémentaire d'utiliser votre Sneak Attack; vous n'avez pas besoin d'avantage au jet d'attaque pour utiliser votre attaque sournoise contre une créature si vous êtes à 1,50 mètre ou moins d'elle, qu'aucune autre créature n'est à 1,50 mètre ou moins de vous et que vous n'avez pas de désavantage au jet d'attaque. Toutes les autres règles de Sneak Attack s'appliquent toujours à vous."
+        ]
+      },
+      {
+        "name": "Panache",
+        "source": "XGE",
+        "page": 0,
+        "className": "Roublard",
+        "classSource": "PHB",
+        "subclassShortName": "Bretteur",
+        "subclassSource": "XGE",
+        "level": 9,
+        "header": 2,
+        "entries": [
+          "Au niveau 9, votre charme devient extraordinairement séduisant. Par une action, vous pouvez faire un test de Charisme (Persuasion) contesté par le test de Sagesse (Perspicacité) d'une créature. La créature doit pouvoir vous entendre et vous devez partager une langue.",
+          "Si vous réussissez le test et que la créature vous est hostile, elle a un désavantage aux jets d'attaque contre des cibles autres que vous et ne peut pas effectuer d'attaques d'opportunité contre des cibles autres que vous. Cet effet dure 1 minute, jusqu'à ce qu'un de vos compagnons attaque la cible ou l'affecte avec un sort, ou jusqu'à ce que vous et la cible soyez à plus de 18 mètres l'un de l'autre.",
+          "Si vous réussissez le test et que la créature ne vous est pas hostile, elle est charmée par vous pendant 1 minute. Bien que charmé, il vous considère comme une connaissance amicale. Cet effet prend fin immédiatement si vous ou vos compagnons lui faites quelque chose de nocif."
+        ]
+      },
+      {
+        "name": "Manoeuvre élégante",
+        "source": "XGE",
+        "page": 0,
+        "className": "Roublard",
+        "classSource": "PHB",
+        "subclassShortName": "Bretteur",
+        "subclassSource": "XGE",
+        "level": 13,
+        "header": 2,
+        "entries": [
+          "À partir du niveau 13, vous pouvez utiliser une action bonus à votre tour pour obtenir un avantage lors du prochain test de Dextérité (acrobatie) ou de force (athlétisme) que vous effectuerez au cours du même tour."
+        ]
+      },
+      {
+        "name": "Maître dueliste",
+        "source": "XGE",
+        "page": 0,
+        "className": "Roublard",
+        "classSource": "PHB",
+        "subclassShortName": "Bretteur",
+        "subclassSource": "XGE",
+        "level": 17,
+        "header": 2,
+        "entries": [
+          "À partir du niveau 17, votre maîtrise de la lame vous permet de transformer l'échec en succès au combat. Si vous ratez un jet d'attaque, vous pouvez le relancer avec avantage. Une fois que vous l'avez fait, vous ne pouvez plus utiliser cette fonctionnalité tant que vous n'avez pas terminé un repos court ou long."
         ]
       }
     ]
