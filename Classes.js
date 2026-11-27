@@ -492,6 +492,7 @@ export const Dnd5eClasses = () => {
                       <div>
                         <b>Outils: </b>
                         <span>
+                          {console.log(selectedClass.info.proficiencies.tools)}
                         {selectedClass.info.proficiencies.tools?.length > 1 ?
                           selectedClass.info.proficiencies.tools.map((tool, idx) => {
                             return <>{tool}{idx !== selectedClass.info.proficiencies.tools.length - 1 ? ", " : "."}</>
